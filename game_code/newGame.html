@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MemoryCard-Game</title>
+    <meta name="description" content="This is a memory card or match the card game which made by using pure html css
+        and javascript">
+    <link rel="icon" href="./assets/images/rohiGame.png">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/media.css">
+</head>
+
+<body>
+
+    <section class="section section-home">
+        <header>
+            <div class="container">
+                <nav>
+                    <div class="logo">
+                        <img src="./assets/images/rohiGame.png" alt="RohiGames logo" width="150" height="auto">
+                    </div>
+                    <h1>
+                        Tap In Order
+                    </h1>
+                </nav>
+            </div>
+        </header>
+        <div class="home-btn">
+            <button onclick="HideHome()">Start</button>
+            <button id="newGame">Twin Trouble</button>
+        </div>
+        <a href="https://rohit02q.github.io/RohitNav">&copy;Copyright Rohit India &hearts;</a>
+    </section>
+
+    <section class="section section-levels">
+        <header>
+            <div class="container">
+                <nav>
+                    <div class="logo">
+                        <img src="./assets/images/rohiGame.png" alt="RohiGames logo" width="150" height="auto">
+                    </div>
+                    <h1>
+                        Tap In Order
+                    </h1>
+                </nav>
+            </div>
+        </header>
+        <span onclick="showHome()">Back</span>
+        <div class="game-levels">
+            <h2>Choose Type</h2>
+            <div class="level-btn">
+                <button class="choice" id="a">Simple</button>
+                <button class="choice" id="b">Mix</button>
+                <button class="choice" id="c">Letters</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class=" section section-game">
+        <div class="tools">
+            <span onclick="back()">Back</span>
+            <h2 id="level">Type : Simple</h2>
+        </div>
+        <h2 id="maxNumText"></h2>
+        <div class="container" id="container">
+            <div class=" score-card select-area" style="display: flex">
+                <div class="maxNum">
+                    <h3>Select Max Number</h3>
+                    <div>
+                        <button class="maxNum-btn">30</button>
+                        <button class="maxNum-btn">35</button>
+                        <button class="maxNum-btn">40</button>
+                        <button class="maxNum-btn">50</button>
+                    </div>
+
+                </div>
+                <div class="sec">
+                    <h3>Select Time</h3>
+                    <div>
+                        <button class="Time-btn">10</button>
+                        <button class="Time-btn">15</button>
+                        <button class="Time-btn">20</button>
+                        <button class="Time-btn">25</button>
+                        <button class="Time-btn">30</button>
+                        <button class="Time-btn">35</button>
+                        <button class="Time-btn">40</button>
+                        <button class="Time-btn">45</button>
+                    </div>
+                </div>
+                <div class="why">
+                    <h3>How To Play?</h3>
+                    <p id="howToPlay">Click Cards in Correct Order to win</p>
+                </div>
+                <button id="Start-Btn">Play</button>
+            </div>
+            <div class="score-card" id="score-card" style="display: none;"></div>
+            <div class="game-container" id="GameArea">
+                <div class="game-grid newGame-grid">
+                    <!-- All cards will show here -->
+                </div>
+                <div class="game-extra">
+                    <p id="timer">00</p>
+                    <button class="reset-btn" onclick="resetGame()">Reset</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="./script/sound.js"></script>
+    <script src="./script/DomElem.js"></script>
+    <script src="./script/newGame.js"></script>
+</body>
+</html>
